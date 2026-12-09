@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://x-mh-1.github.io/yiceng-site/sitemap.xml

@@ -2,6 +2,10 @@
 
 一个面向照片与宠物纪念礼物的纯静态产品网站。核心特色是浏览器本地运行的“礼物工坊”。
 
+公开网站：<https://x-mh-1.github.io/yiceng-site/>
+
+GitHub 仓库：<https://github.com/x-mh-1/yiceng-site>
+
 ## 本地预览
 
 无需安装依赖。在项目目录运行任意静态文件服务器，例如：
