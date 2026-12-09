@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>忆层 YICENG｜照片与宠物纪念礼物定制</title>
+  <meta name="description" content="忆层是一间小型记忆工作室，把照片、故事与宠物记忆做成可以逐层拆开的纪念礼物。支持本地照片预览与个性定制。">
+  <meta name="theme-color" content="#f2eee6">
+  <meta property="og:title" content="忆层 YICENG｜把回忆，做成看得见的一层">
+  <meta property="og:description" content="不是把照片印在商品上，而是把一段关系重新编排成礼物。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/cat.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "忆层 YICENG",
+      "description": "照片与宠物纪念礼物定制工作室",
+      "inLanguage": "zh-CN"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="忆层首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">忆层 <small>YICENG</small></span>
+      </a>
+      <nav class="main-nav" id="site-navigation" data-nav aria-label="主要导航">
+        <a href="#idea">设计理念</a>
+        <a href="#collection">纪念方式</a>
+        <a href="studio.html">礼物工坊</a>
+        <a href="samples.html">作品样本</a>
+        <a href="about.html">关于忆层</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-dark btn-small" href="studio.html">开始定制 <span class="arrow">↗</span></a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow" data-reveal>MEMORY, GIVEN FORM / 01</span>
+        <h1 id="hero-title" data-reveal>把回忆，<br><em>做成看得见的一层。</em></h1>
+        <p class="hero-lead" data-reveal>不是把一张照片印在商品上，而是把你们的语气、日期、习惯与故事，重新编排成一件可以慢慢拆开的礼物。</p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-dark" href="studio.html">进入礼物工坊 <span class="arrow">↗</span></a>
+          <a class="btn btn-ghost" href="#collection">先看三种纪念方式</a>
+        </div>
+        <div class="hero-meta" data-reveal>
+          <span>照片仅在本地预览</span>
+          <span>小批量手工制作</span>
+          <span>可先试再做</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-tilt-area>
+        <div class="hero-orbit" aria-hidden="true"></div>
+        <div class="gift-stack" data-gift-stack>
+          <div class="gift-layer layer-backing" aria-hidden="true"></div>
+          <article class="gift-layer layer-story">
+            <div class="story-serial">STORY CARD · 2026 / 12</div>
+            <h2 class="story-title" data-story-title>她最喜欢<br>窗边的下午。</h2>
+            <p class="story-copy" data-story-copy>不是一只“猫”的照片，而是每天四点，阳光刚好落在竹席上的那一段日子。</p>
+            <div class="story-rule"></div>
+          </article>
+          <div class="gift-layer hero-photo">
+            <img data-hero-image src="assets/cat.jpg" alt="黑白猫的示例照片" width="1400" height="933">
+          </div>
+          <div class="hero-seal" aria-hidden="true">仅此<br>一份</div>
+          <span class="layer-tag tag-photo">01 照片</span>
+          <span class="layer-tag tag-story">02 故事</span>
+          <span class="layer-tag tag-frame">03 材质</span>
+        </div>
+
+        <div class="photo-switcher" aria-label="切换示例照片">
+          <button class="is-active" type="button" data-sample="cat" aria-label="查看猫咪示例">
+            <img src="assets/cat.jpg" alt="">
+          </button>
+          <button type="button" data-sample="dog" aria-label="查看狗狗示例">
+            <img src="assets/dog.jpg" alt="">
+          </button>
+          <button type="button" data-sample="memory" aria-label="查看合照示例">
+            <img src="assets/memory.jpg" alt="">
+          </button>
+        </div>
+
+        <div class="hero-controls">
+          <div class="spread-control">
+            <label for="hero-spread">合拢</label>
+            <input id="hero-spread" data-hero-spread type="range" min="0" max="100" value="58" aria-label="拉开礼物的层次">
+            <label for="hero-spread">拉开</label>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>PHOTO MEMORY</span><span>PET FOREVER</span><span>STORY FIRST</span><span>SMALL BATCH</span><span>MADE WITH CARE</span>
+        <span>PHOTO MEMORY</span><span>PET FOREVER</span><span>STORY FIRST</span><span>SMALL BATCH</span><span>MADE WITH CARE</span>
+      </div>
+    </div>
+
+    <section class="section manifesto" id="idea">
+      <div class="container manifesto-grid">
+        <div class="manifesto-index" data-reveal>DESIGN NOTE<br>NO. 00 / 关于纪念</div>
+        <div>
+          <h2 data-reveal>一张照片只记录了一个瞬间。<br><em>一件礼物，应该留下你们之间的关系。</em></h2>
+          <div class="manifesto-bottom">
+            <p data-reveal>忆层不追求把商品做得更满，而是尝试把记忆留得更准：它喜欢睡在哪里？你们最后一次一起旅行是什么天气？那张照片背后的故事，比照片本身更重要。</p>
+            <a class="signature-link" href="studio.html" data-reveal>用你的照片试一次 <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="anatomy-title">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <span class="eyebrow" data-reveal>ANATOMY OF A MEMORY / 02</span>
+            <h2 class="section-title" id="anatomy-title" data-reveal>一份礼物，<br>拆成<em>四层</em>去看。</h2>
+          </div>
+          <p class="section-note" data-reveal>点击右侧的层次，看看忆层如何把一张普通照片变成一份完整的纪念。每一层都可以由你重新选择。</p>
+        </div>
+
+        <div class="anatomy">
+          <div class="anatomy-visual" data-reveal>
+            <div class="anatomy-circle" aria-hidden="true"></div>
+            <div class="anatomy-specks" aria-hidden="true"><span>01</span><span>02</span><span>03</span><span>04</span></div>
+            <div class="anatomy-frame">
+              <img src="assets/dog.jpg" alt="叼着花的金毛犬示例照片" width="1400" height="2099">
+            </div>
+          </div>
+
+          <div class="layer-accordion" data-layer-accordion>
+            <div class="layer-item is-open">
+              <button class="layer-button" type="button" aria-expanded="true">
+                <span class="layer-number">01</span>
+                <span class="layer-name">照片，不只是正中裁切</span>
+                <span class="layer-plus" aria-hidden="true"></span>
+              </button>
+              <div class="layer-panel">
+                <p>保留耳朵、爪子、背景里的小物件，也可以根据照片重新安排留白。裁切前会先把预览发给你确认。</p>
+              </div>
+            </div>
+            <div class="layer-item">
+              <button class="layer-button" type="button" aria-expanded="false">
+                <span class="layer-number">02</span>
+                <span class="layer-name">故事，写进礼物的夹层</span>
+                <span class="layer-plus" aria-hidden="true"></span>
+              </button>
+              <div class="layer-panel">
+                <p>一句口头禅、一个重要日期，或者只有你们懂的梗。故事卡可以藏在相框背后，也可以成为礼物打开时看到的第一页。</p>
+              </div>
+            </div>
+            <div class="layer-item">
+              <button class="layer-button" type="button" aria-expanded="false">
+                <span class="layer-number">03</span>
+                <span class="layer-name">材质，决定它待多久</span>
+                <span class="layer-plus" aria-hidden="true"></span>
+              </button>
+              <div class="layer-panel">
+                <p>木质的温润、亚克力的轻盈、纸张的触感。材质不是装饰选项，而是这件礼物今后会以什么方式进入日常生活。</p>
+              </div>
+            </div>
+            <div class="layer-item">
+              <button class="layer-button" type="button" aria-expanded="false">
+                <span class="layer-number">04</span>
+                <span class="layer-name">包装，是拆开记忆的动作</span>
+                <span class="layer-plus" aria-hidden="true"></span>
+              </button>
+              <div class="layer-panel">
+                <p>不在产品外面套一个普通快递盒，而是设计一次有节奏的打开过程。外层保护，中层解释，最里面才是属于你们的照片与故事。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="collection" aria-labelledby="collection-title">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <span class="eyebrow" data-reveal>THREE WAYS TO REMEMBER / 03</span>
+            <h2 class="section-title" id="collection-title" data-reveal>不是三种商品，<br>是三种<em>保存关系</em>的方式。</h2>
+          </div>
+          <p class="section-note" data-reveal>先从照片和故事开始。尺寸、材质和文字都能在工坊内实时预览，不需要先提交个人资料。</p>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card" data-reveal>
+            <div class="product-top"><span class="product-no">FORM / 01</span><span class="product-price">¥129 起</span></div>
+            <div class="product-visual">
+              <div class="card-photo-wrap"><img src="assets/dog.jpg" alt="木框照片礼物示例" loading="lazy"></div>
+              <div class="mini-note">它叫奶糖。<br>喜欢把花叼回家。</div>
+            </div>
+            <div class="product-bottom">
+              <h3 class="product-name">留一层相框</h3>
+              <p class="product-desc">木质相框、照片与一张可替换故事卡。适合放进书桌、床头或那个每天都会经过的位置。</p>
+              <a class="product-link" href="studio.html?product=frame"><span>试着放进我的照片</span><span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-reveal>
+            <div class="product-top"><span class="product-no">FORM / 02</span><span class="product-price">¥159 起</span></div>
+            <div class="product-visual">
+              <div class="card-photo-wrap"><img src="assets/cat.jpg" alt="宠物肖像纪念品示例" loading="lazy"></div>
+            </div>
+            <div class="product-bottom">
+              <h3 class="product-name">它的肖像</h3>
+              <p class="product-desc">保留宠物最像自己的表情，配上名字、年份或一句只属于它的小注脚。</p>
+              <a class="product-link" href="studio.html?product=portrait"><span>制作它的肖像</span><span>↗</span></a>
+            </div>
+          </article>
+
+          <article class="product-card" data-reveal>
+            <div class="product-top"><span class="product-no">FORM / 03</span><span class="product-price">¥239 起</span></div>
+            <div class="product-visual">
+              <div class="card-photo-wrap"><img src="assets/memory.jpg" alt="朋友合照纪念盒示例" loading="lazy"></div>
+                <div class="mini-note">那年夏天<br>风很大，海很亮。</div>
+            </div>
+            <div class="product-bottom">
+              <h3 class="product-name">故事层礼盒</h3>
+              <p class="product-desc">照片、故事卡和隐藏小层组成一份完整的礼物，为毕业、生日、周年或告别准备。</p>
+              <a class="product-link" href="studio.html?product=box"><span>打开礼盒工坊</span><span>↗</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="studio-banner" data-reveal>
+          <div class="studio-banner-copy">
+            <span class="eyebrow">TRY BEFORE YOU ORDER</span>
+            <h2>先试做，<br>再决定。</h2>
+            <p>上传一张照片，选择产品、尺寸和材质。所有预览都在你的浏览器里完成，图片不会发到服务器。</p>
+            <a class="btn" href="studio.html">打开礼物工坊 <span class="arrow">↗</span></a>
+          </div>
+          <div class="studio-board" aria-hidden="true">
+            <div class="studio-board-top"><span>Preview Board</span><span>Local only</span></div>
+            <div class="studio-board-photo"><img src="assets/memory.jpg" alt=""></div>
+            <div class="spec-line"><span>FORMAT</span><span>记忆礼盒 / M</span></div>
+            <div class="spec-line"><span>MATERIAL</span><span>自然木 + 米白纸</span></div>
+            <div class="spec-line"><span>STORY</span><span>那年夏天，风很大</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="scenes-title">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <span class="eyebrow" data-reveal>WHEN TO GIVE / 04</span>
+            <h2 class="section-title" id="scenes-title" data-reveal>适合送出去的时刻，<br>往往不是<em>节日</em>。</h2>
+          </div>
+          <p class="section-note" data-reveal>以下都是示例场景，不是虚构客户评价。真正重要的是：找到属于你们关系里的那一个小小证据。</p>
+        </div>
+
+        <div class="scenes">
+          <article class="scene-card" data-reveal>
+            <span class="scene-index">SCENE / 01</span>
+            <span class="scene-quote" aria-hidden="true">“</span>
+            <h3>它陪伴了你<br>很多年</h3>
+            <p>纪念不仅是告别，也可以是在平常的一天里，重新看见它曾经怎样进入你的生活。</p>
+          </article>
+          <article class="scene-card" data-reveal>
+            <span class="scene-index">SCENE / 02</span>
+            <span class="scene-quote" aria-hidden="true">“</span>
+            <h3>你们曾经<br>一起去过哪里</h3>
+            <p>照片不一定要拍得完美。模糊的合照、被风吹乱的头发，都可能比摆拍更像那一天的真相。</p>
+          </article>
+          <article class="scene-card" data-reveal>
+            <span class="scene-index">SCENE / 03</span>
+            <span class="scene-quote" aria-hidden="true">“</span>
+            <h3>有些话，<br>想留在礼物里</h3>
+            <p>写不进聊天框的话，可以变成一张藏在背面的故事卡。等对方亲自打开那一层。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <span class="eyebrow" data-reveal>HOW IT WORKS / 05</span>
+            <h2 class="section-title" id="process-title" data-reveal>从照片到礼物，<br>一共<em>四步</em>。</h2>
+          </div>
+        </div>
+        <div class="process-list">
+          <div class="process-step" data-reveal>
+            <span class="process-no">01 / PHOTO</span>
+            <span class="process-title">放进一张照片</span>
+            <span class="process-desc">在本地工坊里试排版，不需要注册。换一张、放大一点，都没关系。</span>
+            <span class="process-icon" aria-hidden="true">JPG</span>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-no">02 / STORY</span>
+            <span class="process-title">留下一句话</span>
+            <span class="process-desc">写下名字、日期、它的小习惯，或者一句只有对方能看懂的话。</span>
+            <span class="process-icon" aria-hidden="true">TXT</span>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-no">03 / CHOOSE</span>
+            <span class="process-title">选择形式与材质</span>
+            <span class="process-desc">实时查看不同尺寸、木色和礼盒层次，保存一张效果图再慢慢决定。</span>
+            <span class="process-icon" aria-hidden="true">A/B</span>
+          </div>
+          <div class="process-step" data-reveal>
+            <span class="process-no">04 / MAKE</span>
+            <span class="process-title">小批量制作与寄出</span>
+            <span class="process-desc">正式下单后，人工确认排版与文字，再进入制作。数量少一点，沟通多一点。</span>
+            <span class="process-icon" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-panel" data-reveal>
+          <div class="about-stamp" aria-hidden="true">
+            <strong>忆层</strong>
+            <small>SMALL MEMORY STUDIO<br>EST. 2026</small>
+          </div>
+          <div class="about-copy" id="about-title">
+            <span class="eyebrow">ABOUT THE STUDIO</span>
+            <h2>认真做好少量，<br>比快速复制很多更重要。</h2>
+            <p>忆层从一个很简单的念头开始：照片留在手机里会不断被新的照片盖住，而一件被重新解释过的礼物，会让某个瞬间重新拥有自己的位置。</p>
+            <p>这是一种个人化、小批量、需要沟通的制作方式。我们不假装它适合所有人，但希望每个故事都能找到合适的表达。</p>
+            <div class="principles">
+              <span>小批量</span><span>人工确认</span><span>隐私优先</span><span>可以慢慢想</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-intro">
+          <div>
+            <span class="eyebrow" data-reveal>BEFORE YOU ASK / 06</span>
+            <h2 class="section-title" id="faq-title" data-reveal>你可能想<br><em>先知道</em>。</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>上传的照片会保存在你的服务器上吗？</summary>
+            <div class="faq-answer">不会。当前工坊完全在浏览器本地运行，上传的照片只存在于你的设备内。正式定制若需要发送原图，应当通过双方确认的私密渠道进行。</div>
+          </details>
+          <details class="faq-item">
+            <summary>什么样的照片适合做纪念礼物？</summary>
+            <div class="faq-answer">清晰度足够、能看清主体即可。合照、宠物近照、生活抓拍都适合。即使画面不完美，只要它对你们有意义，也可以先放进工坊看效果。</div>
+          </details>
+          <details class="faq-item">
+            <summary>网站上的价格就是最终成交价吗？</summary>
+            <div class="faq-answer">页面展示的是示例起始价。选择尺寸、材质和礼盒组合后价格会即时变化。最终价格、运费、制作周期和修改范围应在正式下单前由店主确认。</div>
+          </details>
+          <details class="faq-item">
+            <summary>可以先保存效果但不购买吗？</summary>
+            <div class="faq-answer">可以。工坊支持下载效果图并复制定制需求。你可以先给朋友看，或者把效果图留在相册里，等真正决定时再联系制作。</div>
+          </details>
+          <details class="faq-item">
+            <summary>多久可以收到？</summary>
+            <div class="faq-answer">具体周期取决于产品、制作排期与收货地区。正式上线后应在商品页明确显示制作周期和物流范围，避免使用无法兑现的时效承诺。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta-inner" data-reveal>
+          <span class="eyebrow">YOUR MEMORY, ONE LAYER AT A TIME</span>
+          <h2>先放进一张照片，<br><em>看看它会不会说话。</em></h2>
+          <p>不用注册，不用上传到云端。只需要一张照片和一句想留下的话。</p>
+          <a class="btn" href="studio.html">开始免费试做 <span class="arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="brand-name">忆层 <small>YICENG</small></span>
+          </a>
+          <p class="footer-lead">把照片、宠物记忆与那些不容易说出口的话，做成一层层可以亲手拆开的礼物。</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="studio.html">礼物工坊</a>
+          <a href="samples.html">作品样本</a>
+          <a href="about.html">关于忆层</a>
+        </div>
+        <div class="footer-col">
+          <h3>Information</h3>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">使用条款</a>
+          <a href="studio.html#studio-notes">制作说明</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> YICENG / MEMORY LAYERS</span>
+        <span>示例照片来自 Unsplash，仅作产品展示</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="app.js"></script>
+</body>
+</html>

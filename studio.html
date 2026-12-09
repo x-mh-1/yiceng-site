@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>礼物工坊｜忆层 YICENG</title>
+  <meta name="description" content="上传照片，在浏览器本地预览照片相框、宠物肖像与故事礼盒。选择尺寸、材质和文字，实时查看价格并下载效果图。">
+  <meta name="theme-color" content="#f2eee6">
+  <meta property="og:title" content="忆层礼物工坊｜先试做，再决定">
+  <meta property="og:description" content="照片只在你的浏览器本地处理，免费预览你的纪念礼物。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/cat.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header is-scrolled" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="忆层首页">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="brand-name">忆层 <small>YICENG</small></span>
+      </a>
+      <nav class="main-nav" id="site-navigation" data-nav aria-label="主要导航">
+        <a href="index.html#idea">设计理念</a>
+        <a href="index.html#collection">纪念方式</a>
+        <a href="studio.html" aria-current="page">礼物工坊</a>
+        <a href="samples.html">作品样本</a>
+        <a href="about.html">关于忆层</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-dark btn-small" href="#studio-maker">开始试做 <span class="arrow">↓</span></a>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false" aria-label="打开菜单">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="studio-main">
+    <section class="studio-hero">
+      <div class="container studio-hero-grid">
+        <div>
+          <span class="eyebrow">GIFT LAB / DIRECT IN BROWSER</span>
+          <h1>把一张照片，<br><em>拆成一份礼物。</em></h1>
+          <p>上传照片、选择形式、试试材质，再写下一句想留下的话。这里是免费的试做空间，不会自动下单。</p>
+        </div>
+        <aside class="privacy-card">
+          <strong><span class="privacy-dot"></span>这张照片不会离开你的设备</strong>
+          <p>上传、裁切、预览与下载全部在浏览器本地完成。网站不设图片上传服务器，也不会保存你选择的照片。</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="studio-shell" id="studio-maker" aria-label="纪念礼物在线设计工坊">
+      <div class="container">
+        <div class="studio-layout">
+          <div class="studio-workspace">
+            <div class="workspace-top"><span>LIVE PREVIEW / 本地实时预览</span><span data-preview-status>示例照片</span></div>
+
+            <div class="sample-switcher" aria-label="选择示例照片">
+              <button class="is-active" type="button" data-studio-sample="cat" aria-label="使用猫咪示例">
+                <img src="assets/cat.jpg" alt="">
+              </button>
+              <button type="button" data-studio-sample="dog" aria-label="使用狗狗示例">
+                <img src="assets/dog.jpg" alt="">
+              </button>
+              <button type="button" data-studio-sample="memory" aria-label="使用合照示例">
+                <img src="assets/memory.jpg" alt="">
+              </button>
+            </div>
+
+            <div class="preview-stage" data-preview-tilt>
+              <div class="preview-object" data-preview-object data-product="frame">
+                <div class="preview-layer preview-back" aria-hidden="true"></div>
+                <div class="preview-layer preview-story">
+                  <span class="preview-story-kicker">STORY CARD / 我们的纪念</span>
+                  <h2 class="preview-story-title" data-preview-story-title>她最喜欢窗边的下午</h2>
+                  <p class="preview-story-copy" data-preview-story-copy>2026 · 专属故事卡<br>照片只在本地预览</p>
+                </div>
+                <div class="preview-layer preview-frame">
+                  <img class="preview-photo" data-preview-photo src="assets/cat.jpg" alt="待定制的示例照片">
+                </div>
+                <div class="preview-label">
+                  <b data-preview-name>MOMO / 2026</b>
+                  <span data-preview-format>OAK FRAME</span>
+                </div>
+                <div class="preview-stamp" aria-hidden="true">忆层<br>专属</div>
+              </div>
+            </div>
+
+            <div class="workspace-controls">
+              <label for="layer-range">合拢</label>
+              <input id="layer-range" data-layer-range type="range" min="0" max="100" value="48" aria-label="调整礼物层次展开程度">
+              <label for="layer-range">拆开</label>
+            </div>
+          </div>
+
+          <form class="studio-panel" data-studio-form>
+            <div class="panel-header">
+              <h2>定制你的那一层</h2>
+              <span class="panel-step">01—04<br>FREE PREVIEW</span>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label"><span>01 / 放入照片</span><small>JPG · PNG · WebP</small></div>
+              <label class="upload-zone" data-upload-zone>
+                <input data-photo-input type="file" accept="image/jpeg,image/png,image/webp">
+                <span class="upload-thumb" data-upload-thumb><img data-upload-preview src="assets/cat.jpg" alt=""></span>
+                <span class="upload-copy">
+                  <strong>点击上传，或把照片拖到这里</strong>
+                  <span>建议使用主体清晰、分辨率较高的照片</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label"><span>02 / 选择形式</span><small>可随时切换</small></div>
+              <div class="option-grid">
+                <button class="option-card is-active" type="button" data-product-option="frame">
+                  留一层相框
+                  <small>FROM ¥129</small>
+                </button>
+                <button class="option-card" type="button" data-product-option="portrait">
+                  它的肖像
+                  <small>FROM ¥159</small>
+                </button>
+                <button class="option-card" type="button" data-product-option="box">
+                  故事层礼盒
+                  <small>FROM ¥239</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label"><span>03 / 尺寸与材质</span><small data-material-name>自然木</small></div>
+              <div class="size-options" aria-label="选择尺寸">
+                <button class="pill-option" type="button" data-size="S">小号 / S</button>
+                <button class="pill-option is-active" type="button" data-size="M">中号 / M</button>
+                <button class="pill-option" type="button" data-size="L">大号 / L</button>
+              </div>
+              <div class="material-options" aria-label="选择材质" style="margin-top:10px">
+                <button class="material-option is-active" type="button" data-material="oak" data-color="#a9784a" style="--swatch:#a9784a">自然木</button>
+                <button class="material-option" type="button" data-material="walnut" data-color="#5c3d2d" style="--swatch:#5c3d2d">深胡桃</button>
+                <button class="material-option" type="button" data-material="cream" data-color="#d8cbb8" style="--swatch:#d8cbb8">米白亚克力</button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <div class="control-label"><span>04 / 留下一句话</span><small>最多 24 字</small></div>
+              <textarea class="text-input" data-story-input maxlength="24" placeholder="比如：她最喜欢窗边的下午">她最喜欢窗边的下午</textarea>
+            </div>
+
+            <div class="price-panel">
+              <div>
+                <div class="price-label">当前示例价格</div>
+                <div class="price-value"><span data-price>129</span><small>元起</small></div>
+              </div>
+              <div class="price-label" style="text-align:right">不含运费<br>以正式确认为准</div>
+            </div>
+
+            <div class="studio-actions">
+              <button class="btn btn-dark" type="button" data-download>保存效果图 <span class="arrow">↓</span></button>
+              <button class="btn btn-ghost" type="button" data-copy-order>复制定制需求</button>
+            </div>
+            <p class="studio-disclaimer">这是智能排版效果参考，不代表最终质感与颜色。正式下单前应人工确认照片裁切、文字、材料、价格、制作周期与售后范围。</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="container studio-notes" id="studio-notes" aria-label="工坊说明">
+      <article class="studio-note">
+        <span>01 / PRIVATE</span>
+        <h3>本地预览</h3>
+        <p>照片不会上传到服务器。关闭页面后，浏览器不会主动保留你选中的图片。</p>
+      </article>
+      <article class="studio-note">
+        <span>02 / HONEST</span>
+        <h3>效果图不是承诺</h3>
+        <p>浏览器预览用于帮助你确定方向，真实材质、颜色与印刷效果需在下单时进一步确认。</p>
+      </article>
+      <article class="studio-note">
+        <span>03 / SLOW</span>
+        <h3>少量、慢一点</h3>
+        <p>忆层更适合需要沟通与个性解释的礼物，不适合追求当天出货或完全标准化的人。</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="brand-name">忆层 <small>YICENG</small></span>
+          </a>
+          <p class="footer-lead">试做不需要注册。正式定制前，请与店主确认照片、文字、价格和交付方式。</p>
+        </div>
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="index.html">返回首页</a>
+          <a href="samples.html">作品样本</a>
+          <a href="about.html">关于忆层</a>
+        </div>
+        <div class="footer-col">
+          <h3>Information</h3>
+          <a href="privacy.html">隐私政策</a>
+          <a href="terms.html">使用条款</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year></span> YICENG / MEMORY LAYERS</span>
+        <span>照片仅在浏览器本地处理</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="app.js"></script>
+  <script src="studio.js"></script>
+</body>
+</html>
